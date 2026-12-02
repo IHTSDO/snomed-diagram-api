@@ -1,9 +1,9 @@
 Package: snomed-diagram-api
-Version: 1.1.1
+Version: [[version]]
 Section: web
 Priority: optional
 Architecture: all
-Depends: nodejs (>= 18.0.0), supervisor
+Depends: nodejs (>= 24.0.0), supervisor
 Maintainer: SNOMED International <info@snomed.org>
 Description: SNOMED CT Concept Diagram API
  This API provides a way to generate a concept diagram for a given SNOMED CT concept.
