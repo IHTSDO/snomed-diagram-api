@@ -18,8 +18,8 @@
         <maven.compiler.target>11</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <packageName>snomed-diagram-api</packageName>
-        <node.version>22.16.0</node.version>
-        <npm.version>11.4.2</npm.version>
+        <node.version>24.23.0</node.version>
+        <npm.version>11.21.3</npm.version>
     </properties>
 
     <build>

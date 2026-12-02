@@ -24,7 +24,7 @@ This project includes a Maven build configuration that creates a Debian package 
 
 - Java 11 or higher
 - Maven 3.6 or higher
-- Node.js 18+ (will be installed automatically by the build)
+- Node.js 24+ (will be installed automatically by the build)
 
 ### Building the Debian Package
 
@@ -43,12 +43,12 @@ Before installing the package, ensure you have the required dependencies:
 
 ```bash
 # Add NodeJS debian package source
-curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
 
 # Update package list
 sudo apt-get update
 
-# Install NodeJS 20.x
+# Install NodeJS 24.x
 sudo apt-get install nodejs
 ```
 
@@ -116,8 +116,8 @@ The Debian package installs:
 ### Dependencies
 
 The package automatically installs these system dependencies:
-- Node.js 18+
-- npm 9+
+- Node.js 24+
+- npm 11+
 - supervisor
 - chromium-browser (for Puppeteer)
 
